@@ -1093,6 +1093,14 @@ function lam:RegisterOptionControls(addonID, optionsTable) --optionsTable = {sli
     addonToOptionsMap[addonID] = optionsTable
 end
 
+--METHOD: GET OPTIONS TABLE
+--returns the options table registered with :RegisterOptionControls, or nil
+--Usage:
+-- addonID = "string"; the same string passed to :RegisterAddonPanel
+function lam:GetOptionsTable(addonID)
+    return addonToOptionsMap[addonID]
+end
+
 --INTERNAL FUNCTION
 --creates LAM's Addon Settings entry in ZO_GameMenu
 local function CreateAddonSettingsMenuEntry()
